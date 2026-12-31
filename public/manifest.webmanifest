@@ -1,0 +1,5 @@
+{
+  "name":"Mada Fitness","short_name":"Mada Fitness","start_url":"./","scope":"./",
+  "display":"standalone","theme_color":"#101113","background_color":"#101113",
+  "icons":[{"src":"icon-192.png","type":"image/png","sizes":"192x192"},{"src":"icon-512.png","type":"image/png","sizes":"512x512"}]
+}
